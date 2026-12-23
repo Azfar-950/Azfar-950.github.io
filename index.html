@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Azfar Bilal | Computer Vision &amp; Edge AI Engineer</title>
-<meta name="description" content="Azfar Bilal: computer vision and edge AI engineer. Real-time detection, tracking and multi-camera systems optimized with TensorRT and CUDA, deployed on NVIDIA Jetson and AWS. Open to relocating to the US.">
+<title>Azfar Bilal | AI &amp; Computer Vision Engineer</title>
+<meta name="description" content="Azfar Bilal: AI and computer vision engineer. Real-time multi-camera systems, LLM products and the Python back ends they run on. Open to remote work or relocation.">
 <meta name="author" content="Azfar Bilal">
 <link rel="canonical" href="https://azfar-950.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://azfar-950.github.io/">
-<meta property="og:title" content="Azfar Bilal | Computer Vision &amp; Edge AI Engineer">
-<meta property="og:description" content="Real-time detection, tracking and multi-camera systems, made fast enough to ship with TensorRT, CUDA, NVIDIA Jetson and AWS.">
+<meta property="og:title" content="Azfar Bilal | AI &amp; Computer Vision Engineer">
+<meta property="og:description" content="Real-time multi-camera systems, LLM products and the Python back ends they run on.">
 <meta property="og:image" content="https://azfar-950.github.io/pfp.jpg">
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -473,7 +473,7 @@
   .contact-sub { font-size:1rem; color:var(--muted); margin-bottom:3rem; line-height:1.7; }
 
   .contact-cards {
-    display: grid; grid-template-columns: repeat(3,1fr); gap: 1px;
+    display: grid; grid-template-columns: repeat(4,1fr); gap: 1px;
     background: var(--border); border: 1px solid var(--border);
     margin-bottom: 3rem;
   }
@@ -651,7 +651,7 @@
 <!-- ── HERO ── -->
 <section id="home">
   <div class="hero-left">
-    <div class="hero-eyebrow">Computer Vision &amp; Edge AI Engineer</div>
+    <div class="hero-eyebrow">AI &amp; Computer Vision Engineer</div>
     <h1 class="hero-title">
       <span class="line"><span>Building</span></span>
       <span class="line"><span class="accent-word glitch" data-text="Vision">Vision</span></span>
@@ -659,11 +659,11 @@
       <span class="line"><span>that Ship.</span></span>
     </h1>
     <p class="hero-desc">
-      I'm <strong style="color:var(--text)">Azfar Bilal</strong>, an AI / Computer Vision Engineer at SovaVis and a 2026 Computer Science graduate of FAST NUCES. I build real-time detection, tracking and multi-camera systems, then make them fast enough to ship with TensorRT, custom CUDA kernels, NVIDIA Jetson and AWS.
+      I'm <strong style="color:var(--text)">Azfar Bilal</strong>, an AI and computer vision engineer and the first employee at SovaVis. In my first year I built four vision products there, one of them a parking-enforcement SaaS that is live. I take models from a notebook to real cameras, real APIs and real users.
     </p>
     <div class="hero-ctas">
       <a href="#projects" class="btn-primary">
-        <span>View Projects</span>
+        <span>See My Work</span>
         <span>→</span>
       </a>
       <a href="Azfar_Bilal_Resume.pdf" target="_blank" rel="noopener" class="btn-outline">
@@ -693,15 +693,14 @@
       <div class="profile-img-wrap">
         <img src="pfp.jpg" alt="Azfar Bilal" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
         <div class="profile-placeholder" style="display:none;">
-          <span style="font-size:3rem;">👤</span>
-          <span>Place pfp.jpg<br>in same folder</span>
+          <span style="font-size:3rem;">AB</span>
         </div>
       </div>
       <div class="status-badge">
         <div class="status-dot"></div>
         <div class="status-text">
           <strong>Open to Opportunities</strong>
-          Full-time · Relocating to the US
+          Remote or relocation
         </div>
       </div>
     </div>
@@ -752,7 +751,7 @@
           I'm an <strong>AI / Computer Vision Engineer at SovaVis</strong> and a <strong>2026 Computer Science graduate of FAST NUCES</strong>. I like the unglamorous part of AI: taking a model that works in a notebook and making it <strong>fast, reliable and cheap enough to run in the real world</strong>, whether that is a GPU server, an AWS cluster or a board the size of my hand.
         </p>
         <p class="about-intro reveal reveal-delay-2" style="margin-top:-1rem;">
-          I earned the <strong>Dean's Honor List</strong> in my 7th semester. I'm looking for full-time computer vision, edge AI or ML infrastructure roles, and I'm <strong>open to relocating to the US</strong>.
+          I joined SovaVis as its <strong>first employee</strong>, beside the two founders, while I was finishing my degree. Today the team is more than 20 people. I'm looking for a full-time AI, computer vision or back-end role, <strong>remote or with relocation</strong>.
         </p>
         <div class="skills-grid reveal reveal-delay-2">
           <div class="skill-chip">YOLO · ByteTrack · Re-ID</div>
@@ -793,8 +792,10 @@
         <div class="exp-role">AI / Computer Vision Engineer</div>
         <div class="exp-company">SovaVis</div>
         <ul class="exp-list">
+          <li><strong>First employee</strong>, hired by the two founders while I finished my degree. The company has since grown to more than 20 people.</li>
           <li>Built <strong>AwareCam</strong>, a video analytics platform running <strong>10 to 12 concurrent RTSP feeds on one GPU at 100+ FPS</strong> with under 100 ms latency and zone- and schedule-aware alerts.</li>
-          <li>Engineered <strong>LotIQ</strong>, a multi-tenant AWS parking-violation SaaS with <strong>cross-camera vehicle re-identification</strong> and an automated towing workflow. Its GPU pipeline idles at 1 FPS and scales to 8 FPS only when a candidate violation appears.</li>
+          <li>Built <strong>LotIQ</strong>, a <strong>live</strong> parking-enforcement SaaS on AWS. It follows one vehicle across several cameras, reads its plate and starts the towing workflow. Each camera runs at 1 FPS and moves to 8 FPS only when a violation looks likely, which keeps GPU cost down.</li>
+          <li>Built <strong>document Q&amp;A with RAG</strong> that answers over 100,000+ pages in under a second, and LLM agents behind FastAPI services with authentication and rate limits.</li>
           <li>Built an <strong>offline face-recognition door access system</strong> for a client in Dubai on NVIDIA Jetson Orin Nano, driving relay-actuated locks over GPIO.</li>
           <li>Shipped <strong>Taziza</strong>, a smart-fridge checkout that bills in real time from line-crossing across two cameras, then rebuilt it in <strong>TensorRT</strong> to restore real-time throughput.</li>
           <li>Optimized models with TensorRT (FP16/INT8) and ONNX Runtime, and deployed inference services with Docker, FastAPI, PostgreSQL, AWS and CI/CD (GitHub Actions, MLflow).</li>
@@ -823,6 +824,7 @@
         <ul class="exp-list">
           <li><strong>Dean's Honor List</strong> in Semester 7 for academic excellence.</li>
           <li>Coursework: Deep Learning, MLOps, Generative AI &amp; LLMs, Artificial Intelligence, Data Structures, Operating Systems.</li>
+          <li><strong>Teaching Assistant</strong> for the MLOps course.</li>
         </ul>
       </div>
     </div>
@@ -840,6 +842,27 @@
 
       <div class="project-row reveal">
         <div class="project-num">01</div>
+        <div>
+          <div class="project-name">LotIQ: Multi-Camera Parking Enforcement SaaS</div>
+          <div class="project-objective">Objective: catch parking violations across many cameras and run the towing workflow end to end, without burning GPU budget.</div>
+          <p class="project-desc">Live now. A multi-tenant AWS platform that follows one vehicle across overlapping cameras with appearance-based re-identification, reads plates, and drives the full towing workflow. A two-stage GPU pipeline idles at 1 FPS and scales to 8 FPS only when a candidate violation appears.</p>
+          <div class="project-stack">
+            <span class="stack-badge">YOLOv8</span>
+            <span class="stack-badge">ByteTrack</span>
+            <span class="stack-badge">OSNet Re-ID</span>
+            <span class="stack-badge">TensorRT</span>
+            <span class="stack-badge">AWS Lambda · ECS · SQS</span>
+            <span class="stack-badge">FastAPI</span>
+            <span class="stack-badge">PostgreSQL</span>
+          </div>
+        </div>
+        <div class="project-metric">
+          <div class="metric-val">1→8</div>
+          <div class="metric-label">Adaptive FPS per camera</div>
+        </div>
+      </div>
+      <div class="project-row reveal">
+        <div class="project-num">02</div>
         <div>
           <div class="project-name">AwareCam: Multi-Stream Video Analytics</div>
           <div class="project-objective">Objective: watch a dozen live cameras on one GPU and alert only on what matters.</div>
@@ -863,86 +886,26 @@
         </div>
       </div>
       <div class="project-row reveal">
-        <div class="project-num">02</div>
-        <div>
-          <div class="project-name">LotIQ: Multi-Camera Parking Enforcement SaaS</div>
-          <div class="project-objective">Objective: catch parking violations across many cameras and run the towing workflow end to end, without burning GPU budget.</div>
-          <p class="project-desc">A multi-tenant AWS platform that follows one vehicle across overlapping cameras with appearance-based re-identification, reads plates, and drives the full towing workflow. A two-stage GPU pipeline idles at 1 FPS and scales to 8 FPS only when a candidate violation appears.</p>
-          <div class="project-stack">
-            <span class="stack-badge">YOLOv8</span>
-            <span class="stack-badge">ByteTrack</span>
-            <span class="stack-badge">OSNet Re-ID</span>
-            <span class="stack-badge">TensorRT</span>
-            <span class="stack-badge">AWS Lambda · ECS · SQS</span>
-            <span class="stack-badge">FastAPI</span>
-            <span class="stack-badge">PostgreSQL</span>
-          </div>
-        </div>
-        <div class="project-metric">
-          <div class="metric-val">1→8</div>
-          <div class="metric-label">Adaptive FPS per camera</div>
-        </div>
-      </div>
-      <div class="project-row reveal">
         <div class="project-num">03</div>
         <div>
-          <div class="project-name">Edge AI Door Access on NVIDIA Jetson</div>
-          <div class="project-objective">Objective: open a door for the right person with no keys, no cards and no cloud.</div>
-          <p class="project-desc">Built for a client in Dubai. An NVIDIA Jetson Orin Nano runs face recognition on the device and drives relay-actuated locks over GPIO, so the camera's decision becomes a lock you can hear click. The whole system runs offline on a board smaller than a hand.</p>
+          <div class="project-name">Rubric.ai: AI Exam Evaluation Platform</div>
+          <div class="project-objective">Objective: grade handwritten and MCQ answers instantly for competitive-exam students.</div>
+          <p class="project-desc">A live EdTech SaaS that scans answers, runs OCR, then LLM evaluation, and returns structured feedback in seconds. Launched to 200+ users in its first week, with paying users active.</p>
           <div class="project-stack">
-            <span class="stack-badge">Jetson Orin Nano</span>
-            <span class="stack-badge">Face Recognition</span>
-            <span class="stack-badge">OpenCV</span>
-            <span class="stack-badge">GPIO</span>
-            <span class="stack-badge">Relays</span>
-            <span class="stack-badge">Python</span>
+            <span class="stack-badge">Next.js</span>
+            <span class="stack-badge">React</span>
+            <span class="stack-badge">OpenAI</span>
+            <span class="stack-badge">OCR</span>
+            <span class="stack-badge">Node.js</span>
           </div>
         </div>
         <div class="project-metric">
-          <div class="metric-val">0</div>
-          <div class="metric-label">Cloud calls, fully offline</div>
+          <div class="metric-val">200+</div>
+          <div class="metric-label">Users in week one</div>
         </div>
       </div>
       <div class="project-row reveal">
         <div class="project-num">04</div>
-        <div>
-          <div class="project-name">Taziza: Grab-and-Go Smart Fridge Checkout</div>
-          <div class="project-objective">Objective: charge customers automatically for what they take out of a fridge, and refund what they put back.</div>
-          <p class="project-desc">Real-time product detection and line-crossing logic across two cameras bills items as they leave the fridge and refunds returns automatically. A QR sub-system tells look-alike products apart, and I rebuilt the pipeline in TensorRT to clear a decode bottleneck and restore real-time throughput.</p>
-          <div class="project-stack">
-            <span class="stack-badge">YOLO</span>
-            <span class="stack-badge">ByteTrack</span>
-            <span class="stack-badge">EasyOCR / QR</span>
-            <span class="stack-badge">TensorRT</span>
-            <span class="stack-badge">OpenCV</span>
-          </div>
-        </div>
-        <div class="project-metric">
-          <div class="metric-val">2</div>
-          <div class="metric-label">Synced cameras, live billing</div>
-        </div>
-      </div>
-      <div class="project-row reveal">
-        <div class="project-num">05</div>
-        <div>
-          <div class="project-name">Neural Network Acceleration with CUDA</div>
-          <div class="project-objective">Objective: remove GPU bottlenecks with low-level CUDA kernels and multi-GPU training.</div>
-          <p class="project-desc">Took an MNIST classifier to a 12× speedup with no accuracy loss by writing custom CUDA kernels for matrix operations and convolutions and adding an ONNX-to-TensorRT export path. Built a multi-GPU training pipeline on CUDA streams and unified memory.</p>
-          <div class="project-stack">
-            <span class="stack-badge">CUDA C++</span>
-            <span class="stack-badge">TensorRT</span>
-            <span class="stack-badge">ONNX</span>
-            <span class="stack-badge">OpenACC</span>
-            <span class="stack-badge">Multi-GPU</span>
-          </div>
-        </div>
-        <div class="project-metric">
-          <div class="metric-val">12×</div>
-          <div class="metric-label">Speedup achieved</div>
-        </div>
-      </div>
-      <div class="project-row reveal">
-        <div class="project-num">06</div>
         <div>
           <div class="project-name">RAG + Agentic Detection System</div>
           <div class="project-objective">Objective: let people ask, in plain language, what the cameras are seeing.</div>
@@ -967,41 +930,80 @@
         </div>
       </div>
       <div class="project-row reveal">
-        <div class="project-num">07</div>
+        <div class="project-num">05</div>
         <div>
-          <div class="project-name">Rubric.ai: AI Exam Evaluation Platform</div>
-          <div class="project-objective">Objective: grade handwritten and MCQ answers instantly for competitive-exam students.</div>
-          <p class="project-desc">A live EdTech SaaS that scans answers, runs OCR, then LLM evaluation, and returns structured feedback in seconds. Launched to 200+ users in its first week, with paying users active.</p>
+          <div class="project-name">Open Source: Fixes for AI Connect</div>
+          <div class="project-objective">Objective: find real bugs in a public AI chat SDK, prove them and fix them.</div>
+          <p class="project-desc">Found that the SDK kept a whole PDF in memory every time one could not be opened, and wrote the fix: 50 MB down to 0 MB. Then found and fixed a chat that never loaded after one failed request. Both fixes are open for review.
+            <a href="https://github.com/tensorpass/aiconnect/pull/860" target="_blank" rel="noopener" style="color:var(--accent)">Memory leak fix ↗</a> ·
+            <a href="https://github.com/tensorpass/aiconnect/pull/862" target="_blank" rel="noopener" style="color:var(--accent)">Loader fix ↗</a></p>
           <div class="project-stack">
-            <span class="stack-badge">Next.js</span>
-            <span class="stack-badge">React</span>
-            <span class="stack-badge">OpenAI</span>
-            <span class="stack-badge">OCR</span>
-            <span class="stack-badge">Node.js</span>
+            <span class="stack-badge">TypeScript</span>
+            <span class="stack-badge">pdf.js</span>
+            <span class="stack-badge">Web Components</span>
           </div>
         </div>
         <div class="project-metric">
-          <div class="metric-val">200+</div>
-          <div class="metric-label">Users in week one</div>
+          <div class="metric-val">50→0</div>
+          <div class="metric-label">MB kept per failed PDF</div>
+        </div>
+      </div>
+      <div class="project-row reveal">
+        <div class="project-num">06</div>
+        <div>
+          <div class="project-name">Edge AI Door Access on NVIDIA Jetson</div>
+          <div class="project-objective">Objective: open a door for the right person with no keys, no cards and no cloud.</div>
+          <p class="project-desc">Built for a client in Dubai. An NVIDIA Jetson Orin Nano runs face recognition on the device and drives relay-actuated locks over GPIO, so the camera's decision becomes a lock you can hear click. The whole system runs offline on a board smaller than a hand.</p>
+          <div class="project-stack">
+            <span class="stack-badge">Jetson Orin Nano</span>
+            <span class="stack-badge">Face Recognition</span>
+            <span class="stack-badge">OpenCV</span>
+            <span class="stack-badge">GPIO</span>
+            <span class="stack-badge">Relays</span>
+            <span class="stack-badge">Python</span>
+          </div>
+        </div>
+        <div class="project-metric">
+          <div class="metric-val">0</div>
+          <div class="metric-label">Cloud calls, fully offline</div>
+        </div>
+      </div>
+      <div class="project-row reveal">
+        <div class="project-num">07</div>
+        <div>
+          <div class="project-name">Neural Network Acceleration with CUDA</div>
+          <div class="project-objective">Objective: remove GPU bottlenecks with low-level CUDA kernels and multi-GPU training.</div>
+          <p class="project-desc">Took an MNIST classifier to a 12× speedup with no accuracy loss by writing custom CUDA kernels for matrix operations and convolutions and adding an ONNX-to-TensorRT export path. Built a multi-GPU training pipeline on CUDA streams and unified memory.</p>
+          <div class="project-stack">
+            <span class="stack-badge">CUDA C++</span>
+            <span class="stack-badge">TensorRT</span>
+            <span class="stack-badge">ONNX</span>
+            <span class="stack-badge">OpenACC</span>
+            <span class="stack-badge">Multi-GPU</span>
+          </div>
+        </div>
+        <div class="project-metric">
+          <div class="metric-val">12×</div>
+          <div class="metric-label">Speedup achieved</div>
         </div>
       </div>
       <div class="project-row reveal">
         <div class="project-num">08</div>
         <div>
-          <div class="project-name">Realistic Logo Compositor</div>
-          <div class="project-objective">Objective: make a logo look physically printed on a real surface in a photo.</div>
-          <p class="project-desc">Classical computer vision end to end: a homography warp for perspective, depth-guided shading for lighting, and Poisson seam blending, so the logo respects perspective, light and occlusion. Built as a paid take-home with a full design rationale.</p>
+          <div class="project-name">Taziza: Grab-and-Go Smart Fridge Checkout</div>
+          <div class="project-objective">Objective: charge customers automatically for what they take out of a fridge, and refund what they put back.</div>
+          <p class="project-desc">Real-time product detection and line-crossing logic across two cameras bills items as they leave the fridge and refunds returns automatically. A QR sub-system tells look-alike products apart, and I rebuilt the pipeline in TensorRT to clear a decode bottleneck and restore real-time throughput.</p>
           <div class="project-stack">
+            <span class="stack-badge">YOLO</span>
+            <span class="stack-badge">ByteTrack</span>
+            <span class="stack-badge">EasyOCR / QR</span>
+            <span class="stack-badge">TensorRT</span>
             <span class="stack-badge">OpenCV</span>
-            <span class="stack-badge">Homography</span>
-            <span class="stack-badge">Depth Estimation</span>
-            <span class="stack-badge">Poisson Blending</span>
-            <span class="stack-badge">FastAPI</span>
           </div>
         </div>
         <div class="project-metric">
-          <div class="metric-val">3</div>
-          <div class="metric-label">Perspective · light · occlusion</div>
+          <div class="metric-val">2</div>
+          <div class="metric-label">Synced cameras, live billing</div>
         </div>
       </div>
       <div class="project-row reveal">
@@ -1020,6 +1022,25 @@
         <div class="project-metric">
           <div class="metric-val">8×</div>
           <div class="metric-label">Cluster speedup</div>
+        </div>
+      </div>
+      <div class="project-row reveal">
+        <div class="project-num">10</div>
+        <div>
+          <div class="project-name">Realistic Logo Compositor</div>
+          <div class="project-objective">Objective: make a logo look physically printed on a real surface in a photo.</div>
+          <p class="project-desc">Classical computer vision end to end: a homography warp for perspective, depth-guided shading for lighting, and Poisson seam blending, so the logo respects perspective, light and occlusion. Built as a paid take-home with a full design rationale.</p>
+          <div class="project-stack">
+            <span class="stack-badge">OpenCV</span>
+            <span class="stack-badge">Homography</span>
+            <span class="stack-badge">Depth Estimation</span>
+            <span class="stack-badge">Poisson Blending</span>
+            <span class="stack-badge">FastAPI</span>
+          </div>
+        </div>
+        <div class="project-metric">
+          <div class="metric-val">3</div>
+          <div class="metric-label">Perspective · light · occlusion</div>
         </div>
       </div>
 
@@ -1127,7 +1148,7 @@
         <span style="color:var(--accent)">Remarkable.</span>
       </h2>
       <p class="contact-sub reveal reveal-delay-1">
-        Hiring for computer vision, edge AI or ML infrastructure? I'm open to full-time roles and to relocating to the US. Send me a note and I'll reply quickly.
+        Hiring for AI, computer vision or back end? I'm open to full-time roles, remote or with relocation. Send me a note and I'll reply quickly.
       </p>
       <div class="contact-cards reveal reveal-delay-2">
         <a href="mailto:azfarbilal2004@gmail.com" class="contact-card">
@@ -1145,6 +1166,11 @@
           <div class="cc-label">GitHub</div>
           <div class="cc-value">github.com/Azfar-950</div>
         </a>
+        <a href="https://www.linkedin.com/in/b-azfar" target="_blank" rel="noopener" class="contact-card">
+          <div class="cc-icon">💼</div>
+          <div class="cc-label">LinkedIn</div>
+          <div class="cc-value">linkedin.com/in/b-azfar</div>
+        </a>
       </div>
       <div class="reveal reveal-delay-3" style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
         <a href="mailto:azfarbilal2004@gmail.com" class="btn-primary" style="display:inline-flex; font-size:1rem; padding:1rem 2.5rem;">
@@ -1152,7 +1178,10 @@
           <span>→</span>
         </a>
         <a href="Azfar_Bilal_Resume.pdf" target="_blank" rel="noopener" class="btn-outline" style="display:inline-flex; font-size:1rem; padding:1rem 2.5rem;">
-          <span>Download Résumé</span>
+          <span>Computer Vision Résumé</span>
+        </a>
+        <a href="Azfar_Bilal_Resume_AI_Engineer.pdf" target="_blank" rel="noopener" class="btn-outline" style="display:inline-flex; font-size:1rem; padding:1rem 2.5rem;">
+          <span>AI Engineer Résumé</span>
         </a>
       </div>
     </div>
