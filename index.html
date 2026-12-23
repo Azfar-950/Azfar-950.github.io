@@ -99,6 +99,20 @@ section{padding-block:clamp(72px,9vw,128px)}
 .go:hover{color:var(--ink)}
 .txt .go+.go{margin-left:22px}
 
+/* PiDeck */
+.pi{background:var(--night);color:#eef1f1}
+.pi-t{display:grid;grid-template-columns:repeat(12,1fr);gap:24px 32px;align-items:start}
+.pi-t h2{grid-column:span 6;font-size:clamp(2.1rem,4vw,3.4rem)}
+.pi-t div{grid-column:7/-1;font-size:1.125rem;line-height:1.65;color:#c4ccce}
+.pi-t p+p{margin-top:1.1em}
+.loop{list-style:none;margin:172px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr)}
+.loop li{position:relative;padding:26px 24px 0 0;border-top:2px solid var(--gold)}
+.loop li::before{content:"";position:absolute;left:0;top:-7px;width:12px;height:12px;background:var(--gold)}
+.loop h3{font-size:1.25rem;margin-bottom:8px}
+.loop p{color:#a7b1b4}
+.loop svg{position:absolute;left:0;bottom:calc(100% + 22px);width:120px;height:76px;overflow:visible}
+.loop .bird{fill:#eef1f1}.loop .wire{fill:none;stroke:#5b676c;stroke-width:1.5}.loop .det{fill:none;stroke:var(--gold);stroke-width:2}
+
 /* Other work and code */
 .also{background:var(--slab)}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:64px clamp(40px,6vw,96px)}
@@ -145,6 +159,12 @@ section{padding-block:clamp(72px,9vw,128px)}
   .head h2,.head p,.w,.w.a,.w.b,.w.big .shot,.w.big .txt,.story,.facts{grid-column:1/-1}
   .w.big .txt{margin-top:24px}
   .two{grid-template-columns:1fr}
+  .pi-t{grid-template-columns:minmax(0,1fr)}
+  .pi-t h2,.pi-t div{grid-column:1/-1}
+  .loop{grid-template-columns:minmax(0,1fr);margin-top:160px}
+  .loop li{border-top:0;border-left:2px solid var(--gold);padding:0 0 30px 26px}
+  .loop li:last-child{padding-bottom:0}
+  .loop li::before{left:-7px;top:7px}
 }
 @media (max-width:480px){
   .top{padding-block:14px}
@@ -223,7 +243,7 @@ section{padding-block:clamp(72px,9vw,128px)}
         <div class="txt">
           <h3>Propel</h3>
           <p>Marks O Level and A Level answers, typed or handwritten, against the real mark scheme, and shows where each mark was won or lost. Students can also ask it questions, and it answers from 80,000+ past-paper questions.</p>
-          <p>SovaVis’s own product.</p>
+          <p>It’s our own product, and I worked on all of it: reading the handwriting, the marking, the feedback and the site around it.</p>
           <a class="go" href="https://www.propelcambridge.com/">Visit Propel</a>
         </div>
       </article>
@@ -234,7 +254,7 @@ section{padding-block:clamp(72px,9vw,128px)}
         <div class="txt">
           <h3>Rubric</h3>
           <p>Reads handwritten essays, grades them with a language model and explains the score, for people preparing for Pakistan’s civil service exams. More than 200 students joined in the first week.</p>
-          <p>SovaVis’s own product.</p>
+          <p>Also ours, and I worked on this one end to end too, from OCR and grading to the back end and the site. Changes to production need my approval.</p>
           <a class="go" href="https://rubric.pk/">Visit Rubric</a>
         </div>
       </article>
@@ -254,23 +274,41 @@ section{padding-block:clamp(72px,9vw,128px)}
   </div>
 </section>
 
+<section class="pi" id="pideck">
+  <div class="wrap">
+    <div class="pi-t">
+      <h2>PiDeck: cameras that learn to chase off birds</h2>
+      <div>
+        <p>Small Raspberry Pi cameras spot birds and drive them away with water and a laser. The client needed to run them from anywhere, so I built the whole platform on my own.</p>
+        <p>One web page shows every device: its live screen, terminal, logs and settings, even behind a home router. The same page teaches the cameras to see better.</p>
+      </div>
+    </div>
+    <ol class="loop">
+      <li class="see"><svg viewBox="0 0 120 76" aria-hidden="true"><path class="wire" d="M0 63Q60 70 120 61"/><path class="bird" d="M44 39c3-9 11-14 19-13 4-7 13-9 18-3l9 4-9 3c-1 13-9 22-21 23l-3 11h-3l1-11c-6-1-10-4-12-8L25 52l-4-4z"/><rect class="det" x="16" y="12" width="80" height="56"/></svg><h3>Spot</h3><p>A camera sees a bird and saves the photo.</p></li>
+      <li><h3>Label</h3><p>The app draws the box. A person checks it in the browser.</p></li>
+      <li><h3>Train</h3><p>A GPU on AWS trains a new model, then switches itself off.</p></li>
+      <li><h3>Convert</h3><p>The model is shrunk to fit the small chip on each device.</p></li>
+      <li><h3>Prove</h3><p>It has to run on the real device. If it can’t, the old model comes back by itself.</p></li>
+    </ol>
+  </div>
+</section>
+
 <section class="also">
   <div class="wrap two">
     <div>
-      <h2>Work with no public page</h2>
+      <h2>More from SovaVis</h2>
       <ul class="list">
         <li><h3>A door that knows your face</h3><p>For a client in Dubai. Face recognition runs offline on an NVIDIA Jetson the size of a hand, and opens a real lock.</p></li>
         <li><h3>A fridge that bills you</h3><p>Two cameras see what you take and what you put back. Reading QR codes was slowing it down, so I rebuilt the pipeline in TensorRT to keep up in real time.</p></li>
         <li><h3>Answers from 100,000 pages</h3><p>Document search with RAG that replies in under a second.</p></li>
-        <li><h3>A camera you can talk to</h3><p>Ask in plain words what the cameras are seeing. An LLM agent checks the live detections, raises alerts and writes the summary.</p></li>
       </ul>
     </div>
     <div>
-      <h2>Code you can read</h2>
+      <h2>Projects and open source</h2>
       <ul class="list">
-        <li><h3>Two fixes for AI Connect</h3><p>An open-source chat SDK kept a whole PDF in memory each time one failed to open. I took that from 50 MB to 0, then fixed a chat that never loaded after one failed request. Both are in review.</p><a class="go" href="https://github.com/tensorpass/aiconnect/pull/860">Memory fix</a><a class="go" href="https://github.com/tensorpass/aiconnect/pull/862">Loading fix</a></li>
-        <li><h3>Freight price prediction</h3><p>Predicts the price of a truckload within 1.47% on average, tested only on months the model had never seen.</p><a class="go" href="https://github.com/Azfar-950/freight-rate-prediction">Read the code</a></li>
-        <li><h3>A neural network on CUDA</h3><p>A team project at university. Training got 8.7 times faster on the GPU. I worked on the forward and backward passes.</p><a class="go" href="https://github.com/hadiya-tanveer/mnisit-cuda-optimization">Read the code</a></li>
+        <li><h3>Football highlights that cut themselves</h3><p>Finds the goals and near misses in a match video and joins them into one reel. It can also follow the ball across two or three cameras and switch to the best view.</p></li>
+        <li><h3>A camera you can talk to</h3><p>Ask in plain words what the cameras are seeing. An LLM agent checks the live detections, raises alerts and writes the summary.</p></li>
+        <li><h3>Two fixes for AI Connect</h3><p>An open-source chat SDK kept every failed PDF in memory. I took that from 50 MB to 0, then fixed a chat that never loaded after one failed request. Both are in review.</p><a class="go" href="https://github.com/tensorpass/aiconnect/pull/860">Memory fix</a><a class="go" href="https://github.com/tensorpass/aiconnect/pull/862">Loading fix</a></li>
       </ul>
     </div>
   </div>
