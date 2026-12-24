@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Azfar Bilal, AI engineer</title>
-<meta name="description" content="Azfar Bilal is an AI engineer in Islamabad. See five live products from the SovaVis team: Sportworks, LotIQ, Propel, AwareCam and Rubric. Open to remote work or relocation.">
+<meta name="description" content="Azfar Bilal is an AI engineer in Islamabad who builds AI products you can open today: Sportworks, LotIQ, Propel, Rubric and AwareCam. Looking for a full-time role, remote or with relocation.">
 <meta name="author" content="Azfar Bilal">
 <link rel="canonical" href="https://azfar-950.github.io/">
 <meta property="og:type" content="website">
@@ -12,339 +12,179 @@
 <meta property="og:title" content="Azfar Bilal, AI engineer">
 <meta property="og:description" content="I build AI products you can open today.">
 <meta property="og:image" content="https://azfar-950.github.io/img/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0b0e10">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b0e10'/%3E%3Cpath d='M6 12V6h6M20 6h6v6M26 20v6h-6M12 26H6v-6' fill='none' stroke='%23f0c65a' stroke-width='3'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#ff4a1c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23ff4a1c'/%3E%3Cg fill='%2317100c'%3E%3Ccircle cx='16' cy='6' r='3.4'/%3E%3Ccircle cx='12' cy='14' r='3.2'/%3E%3Ccircle cx='20' cy='14' r='3.2'/%3E%3Ccircle cx='8' cy='24' r='3.6'/%3E%3Ccircle cx='24' cy='24' r='3.6'/%3E%3C/g%3E%3Ccircle cx='16' cy='20' r='2.6' fill='%23fff3e0'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,400..700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-<style>
-/* Colours come from the hero photo: the night, the marble, the suit and the pocket square. */
-:root{
-  --night:#0b0e10; --stone:#e8eaea; --slab:#d3d7d8; --ink:#14191c; --soft:#4a5459;
-  --suit:#79502f; --gold:#f0c65a; --line:#c3c9cb;
-  --sans:"Mona Sans","Helvetica Neue",Helvetica,sans-serif; --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
-  --pad:clamp(20px,5vw,72px);
-}
-@media (prefers-color-scheme:dark){
-  :root{--stone:#14191c;--slab:#1d2428;--ink:#e9ecec;--soft:#a9b3b7;--suit:#e0ac80;--line:#323c41}
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--stone);color:var(--ink);font:400 1.0625rem/1.6 var(--sans);-webkit-font-smoothing:antialiased}
-img{display:block;max-width:100%;height:auto}
-h1,h2,h3{font-stretch:114%;font-weight:600;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
-p{margin:0;text-wrap:pretty}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-.wrap{max-width:1360px;margin:0 auto;padding-inline:var(--pad)}
-.skip{position:absolute;left:-999px;top:0;background:var(--gold);color:#14191c;padding:10px 16px;z-index:9}
-.skip:focus{left:0}
-
-/* Hero */
-.hero{background:var(--night);color:#eef1f1;position:relative;overflow:hidden}
-.top{display:flex;justify-content:space-between;align-items:center;gap:24px;padding-block:22px;position:relative;z-index:3}
-.top a{text-decoration:none;white-space:nowrap}
-.name{font-weight:600;font-stretch:114%;font-size:1.0625rem}
-.top nav{display:flex;gap:clamp(16px,2.4vw,34px);font-size:.9688rem}
-.top nav a{padding-block:8px;border-bottom:2px solid transparent}
-.top nav a:hover{border-color:var(--gold)}
-.hero-in{position:relative;z-index:2;min-height:min(690px,calc(100vh - 76px));display:flex;flex-direction:column;justify-content:center;padding-block:40px 88px}
-.hero h1{font-size:clamp(2.6rem,5.7vw,5.1rem);max-width:10.5em}
-.hero .lede{margin-top:28px;max-width:31em;font-size:clamp(1.0625rem,1.35vw,1.2rem);color:#c4ccce}
-.hero .lede a{color:#fff;text-decoration-color:var(--gold);text-decoration-thickness:2px;text-underline-offset:5px}
-.act{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:38px}
-.btn{display:inline-block;padding:14px 22px;font-weight:600;text-decoration:none;border-radius:4px;border:2px solid var(--gold);background:var(--gold);color:#14191c;transition:background .15s,color .15s}
-.btn:hover{background:#ffdb7d;border-color:#ffdb7d}
-.btn.line{background:none;color:#eef1f1;border-color:#5b676c}
-.btn.line:hover{border-color:#eef1f1}
-.open{margin-top:26px;font-size:.9688rem;color:#a7b1b4}
-.me{position:absolute;z-index:1;right:0;bottom:0;height:100%;aspect-ratio:2424/2400;max-width:62%}
-.me img{width:100%;height:100%;object-fit:cover;object-position:45% 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 34%);mask-image:linear-gradient(90deg,transparent,#000 34%)}
-.box{position:absolute;border:2px solid var(--gold)}
-.box b{position:absolute;left:-2px;bottom:100%;background:var(--gold);color:#14191c;font:500 .8125rem/1 var(--mono);padding:5px 7px;white-space:nowrap}
-.face{left:33.4%;top:14.5%;width:22.2%;height:30.3%}
-.sq{left:56.4%;top:62.9%;width:7.2%;height:4.8%;border-width:1.5px}
-.sq b{font-size:.6875rem;padding:3px 5px}
-@media (prefers-reduced-motion:no-preference){
-  .box{animation:lock .55s cubic-bezier(.2,.9,.3,1) .5s both}
-  .sq{animation-delay:1.5s}
-  .box b{animation:tag .2s linear .95s both}
-  .sq b{animation-delay:1.95s}
-  @keyframes lock{from{opacity:0;transform:scale(1.5)}}
-  @keyframes tag{from{opacity:0}}
-}
-
-/* Work */
-section{padding-block:clamp(72px,9vw,128px)}
-.head{display:grid;grid-template-columns:repeat(12,1fr);gap:20px 32px;align-items:end;margin-bottom:clamp(40px,5vw,68px)}
-.head h2{grid-column:span 7;font-size:clamp(2.1rem,4vw,3.4rem)}
-.head p{grid-column:8/-1;color:var(--soft)}
-.work{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(56px,6.5vw,96px) 32px;align-items:start}
-.w{grid-column:span 6}
-.w.big{grid-column:1/-1;display:grid;grid-template-columns:subgrid;align-items:end}
-.w.big .shot{grid-column:span 8}
-.w.big .txt{grid-column:span 4;margin:0}
-.w.a{grid-column:span 7}.w.b{grid-column:span 5}
-.shot{position:relative;display:block;text-decoration:none;color:inherit}
-.shot img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border:1px solid var(--line);border-radius:0 4px 4px 4px}
-.shot span{display:inline-block;background:var(--ink);color:var(--stone);font:500 .8125rem/1 var(--mono);padding:8px 10px;border-radius:3px 3px 0 0;transition:background .15s,color .15s}
-.shot::after{content:"";position:absolute;inset:29px 0 0;border:3px solid var(--gold);border-radius:0 4px 4px 4px;opacity:0;transform:scale(1.025);transition:opacity .15s,transform .2s;pointer-events:none}
-.shot:hover::after,.shot:focus-visible::after{opacity:1;transform:none}
-.shot:hover span,.shot:focus-visible span{background:var(--gold);color:#14191c}
-.txt{margin-top:24px;max-width:38em}
-.txt h3{font-size:clamp(1.5rem,2.1vw,2rem);margin-bottom:12px}
-.txt p+p{margin-top:12px;color:var(--soft)}
-.go{display:inline-block;margin-top:16px;font-weight:600;color:var(--suit);text-decoration-thickness:2px;text-underline-offset:5px}
-.go:hover{color:var(--ink)}
-.txt .go+.go{margin-left:22px}
-
-/* PiDeck */
-.pi{background:var(--night);color:#eef1f1}
-.pi-t{display:grid;grid-template-columns:repeat(12,1fr);gap:24px 32px;align-items:start}
-.pi-t h2{grid-column:span 6;font-size:clamp(2.1rem,4vw,3.4rem)}
-.pi-t div{grid-column:7/-1;font-size:1.125rem;line-height:1.65;color:#c4ccce}
-.pi-t p+p{margin-top:1.1em}
-.loop{list-style:none;margin:172px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr)}
-.loop li{position:relative;padding:26px 24px 0 0;border-top:2px solid var(--gold)}
-.loop li::before{content:"";position:absolute;left:0;top:-7px;width:12px;height:12px;background:var(--gold)}
-.loop h3{font-size:1.25rem;margin-bottom:8px}
-.loop p{color:#a7b1b4}
-.loop svg{position:absolute;left:0;bottom:calc(100% + 22px);width:120px;height:76px;overflow:visible}
-.loop .bird{fill:#eef1f1}.loop .wire{fill:none;stroke:#5b676c;stroke-width:1.5}.loop .det{fill:none;stroke:var(--gold);stroke-width:2}
-
-/* Other work and code */
-.also{background:var(--slab)}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:64px clamp(40px,6vw,96px)}
-.two h2{font-size:clamp(1.6rem,2.5vw,2.2rem);margin-bottom:30px}
-.list{margin:0;padding:0;list-style:none}
-.list li{padding:22px 0;border-top:1px solid var(--line)}
-@media (prefers-color-scheme:light){.also .list li{border-color:#b4bcbf}}
-.list h3{font-size:1.125rem;font-stretch:100%;letter-spacing:-.005em;margin-bottom:6px;line-height:1.35}
-.list p{color:var(--soft)}
-.list .go{margin-top:8px}
-.list .go+.go{margin-left:18px}
-
-/* About */
-.about{display:grid;grid-template-columns:repeat(12,1fr);gap:48px 32px}
-.about h2{grid-column:1/-1;font-size:clamp(2.1rem,4vw,3.4rem);max-width:15em}
-.story{grid-column:span 7;font-size:1.125rem;line-height:1.65;max-width:36em}
-.story p+p{margin-top:1.15em}
-.facts{grid-column:9/-1;margin:0}
-.facts dt{font-weight:600}
-.facts dd{margin:4px 0 24px;color:var(--soft)}
-.facts dd:last-child{margin-bottom:0}
-
-/* Contact */
-.end{background:var(--night);color:#eef1f1}
-.end h2{font-size:clamp(2.1rem,4vw,3.4rem)}
-.mail{display:inline-block;margin-top:26px;font-weight:600;font-stretch:108%;font-size:clamp(1.25rem,3.4vw,2.6rem);letter-spacing:-.02em;text-decoration-color:var(--gold);text-decoration-thickness:3px;text-underline-offset:9px;overflow-wrap:anywhere}
-.mail:hover{color:var(--gold)}
-.links{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:44px;padding:0;list-style:none}
-.links a{text-underline-offset:5px;text-decoration-color:#5b676c;display:inline-block;padding-block:6px}
-.links a:hover{text-decoration-color:var(--gold)}
-.fine{margin-top:72px;font-size:.875rem;color:#95a0a4;max-width:46em}
-
-@media (max-width:1260px){
-  .me{height:auto;width:57%;max-width:none}
-  .me img{-webkit-mask-image:linear-gradient(90deg,transparent,#000 30%),linear-gradient(transparent,#000 12%);mask-image:linear-gradient(90deg,transparent,#000 30%),linear-gradient(transparent,#000 12%);-webkit-mask-composite:source-in;mask-composite:intersect}
-  .hero .lede{max-width:25em}
-}
-@media (max-width:900px){
-  .hero-in{min-height:0;padding-block:36px 40px}
-  .hero .lede{max-width:31em}
-  .head,.work,.w.big,.about{grid-template-columns:minmax(0,1fr)}
-  .me{position:relative;width:100%;margin-top:8px}
-  .me img{-webkit-mask-image:linear-gradient(transparent,#000 14%);mask-image:linear-gradient(transparent,#000 14%)}
-  .head h2,.head p,.w,.w.a,.w.b,.w.big .shot,.w.big .txt,.story,.facts{grid-column:1/-1}
-  .w.big .txt{margin-top:24px}
-  .two{grid-template-columns:1fr}
-  .pi-t{grid-template-columns:minmax(0,1fr)}
-  .pi-t h2,.pi-t div{grid-column:1/-1}
-  .loop{grid-template-columns:minmax(0,1fr);margin-top:160px}
-  .loop li{border-top:0;border-left:2px solid var(--gold);padding:0 0 30px 26px}
-  .loop li:last-child{padding-bottom:0}
-  .loop li::before{left:-7px;top:7px}
-}
-@media (max-width:480px){
-  .top{padding-block:14px}
-  .top{gap:12px}
-  .top nav{gap:16px;font-size:.9375rem}
-  .top nav a[href="#contact"]{display:none}
-  .name{font-size:1rem}
-  .act .btn{flex:1 1 100%;text-align:center}
-}
-@media print{.hero,.end{background:none;color:#000}.me{display:none}}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,100..900&family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/me-map.webp" type="image/webp">
+<link rel="modulepreload" href="shapes.js"><link rel="modulepreload" href="dots.js">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js','wait');setTimeout(function(){document.documentElement.classList.remove('wait')},5000)</script>
+<script type="module" src="main.js"></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfilePage","mainEntity":{"@type":"Person","name":"Azfar Bilal","jobTitle":"AI engineer","url":"https://azfar-950.github.io/","image":"https://azfar-950.github.io/img/azfar.webp","address":{"@type":"PostalAddress","addressLocality":"Islamabad","addressCountry":"PK"},"worksFor":{"@type":"Organization","name":"SovaVis"},"knowsAbout":["AI agents","Large language models","Retrieval-augmented generation","Computer vision","Edge AI"],"sameAs":["https://github.com/Azfar-950","https://www.linkedin.com/in/b-azfar"]}}
+</script>
 </head>
 <body>
 <a class="skip" href="#work">Skip to the work</a>
+<canvas id="dots" aria-hidden="true"></canvas>
+<div id="you" aria-hidden="true"><i></i><i></i><i></i><i></i><b>you</b></div>
 
-<header class="hero">
-  <div class="wrap top">
-    <a class="name" href="#">Azfar Bilal</a>
-    <nav aria-label="Main">
-      <a href="#work">Work</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-      <a href="Azfar_Bilal_Resume.pdf">Résumé</a>
-    </nav>
-  </div>
-  <div class="wrap hero-in">
-    <h1>I’m Azfar. I build AI products you can open today.</h1>
-    <p class="lede">Cameras that <a href="#lotiq">catch a parking violation</a>. Software that <a href="#propel">marks an exam paper</a>. Sponsor pitches <a href="#sportworks">made in minutes</a>. I’m an AI engineer at <a href="https://www.sovavis.com/">SovaVis</a> in Islamabad, where I was the first person hired.</p>
-    <div class="act">
-      <a class="btn" href="#work">See the work</a>
-      <a class="btn line" href="Azfar_Bilal_Resume.pdf">Download résumé</a>
-    </div>
-    <p class="open">Looking for a full-time role, remote or with relocation.</p>
-  </div>
-  <div class="me">
-    <img src="img/azfar.webp" srcset="img/azfar-800.webp 800w, img/azfar.webp 1500w" sizes="(max-width:900px) 100vw, 60vw" width="1500" height="1485" alt="Azfar Bilal at night in a tan suit, looking to the side" fetchpriority="high">
-    <div class="box face" aria-hidden="true"><b>azfar 0.99</b></div>
-    <div class="box sq" aria-hidden="true"><b>pocket square 0.87</b></div>
-  </div>
+<header class="bar">
+  <a href="#top" data-say="back to the top">Azfar Bilal</a>
+  <nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a><a href="Azfar_Bilal_Resume.pdf" data-say="opens a PDF">Résumé</a></nav>
 </header>
 
-<main>
-<section id="work">
-  <div class="wrap">
-    <div class="head">
-      <h2>Five products, all live</h2>
-      <p>This is SovaVis team work, some for clients and some our own. The pictures come from each product’s public site, so you can open it and check.</p>
-    </div>
-    <div class="work">
+<main id="top">
 
-      <article class="w big" id="sportworks">
-        <a class="shot" href="https://sportworks.io/"><span>sportworks.io</span>
-          <img src="img/sportworks.webp" srcset="img/sportworks-800.webp 800w, img/sportworks.webp 1600w" sizes="(max-width:900px) 100vw, 66vw" width="1600" height="1000" alt="Sportworks home page: a footballer’s photo and a drink can combined into one branded shot"></a>
-        <div class="txt">
-          <h3>Sportworks</h3>
-          <p>Clubs use it to sell sponsorship. It puts a brand on the kit, the LED boards and the stadium, turns that into images and video, and builds the pitch deck around it. Its customers include Aston Villa, Reading FC and Williams Racing.</p>
-          <p>I’ve been an engineer on it since July 2026, working across the AI image tools, video and decks.</p>
-          <a class="go" href="https://sportworks.io/">Visit Sportworks</a>
-        </div>
-      </article>
+<section class="hero" data-scene="hero">
+  <h1><span class="sr">Azfar Bilal, AI engineer</span> <span class="name" aria-hidden="true"><span>A</span><span>Z</span><span>F</span><span>A</span><span>R</span></span></h1>
+  <div class="stage" data-dots="portrait"><noscript><img class="plain" src="img/azfar-cut.webp" alt="Azfar in a brown suit and white shirt, looking to the side" width="920" height="948"></noscript></div>
+  <div class="pitch">
+    <p class="lead">I build AI products you can open today.</p>
+    <p class="go"><a class="btn" href="#work" data-say="five live products">See the work</a><button class="btn line" id="see" type="button" data-say="uses your camera, if you allow it">Let it see you</button></p>
+  </div>
+  <div class="facts">
+    <p>AI engineer in Islamabad. I was the first employee at SovaVis, which is now more than 20 people.</p>
+    <p>Looking for a full-time role, remote or with relocation.</p>
+    <p class="hint" id="hint" aria-live="polite"></p>
+  </div>
+</section>
 
-      <article class="w a" id="lotiq">
-        <a class="shot" href="https://www.lotiq.pro/"><span>lotiq.pro</span>
-          <img src="img/lotiq.webp" srcset="img/lotiq-800.webp 800w, img/lotiq.webp 1600w" sizes="(max-width:900px) 100vw, 58vw" width="1600" height="1000" loading="lazy" alt="LotIQ home page: Turn your property into a self-managing asset"></a>
-        <div class="txt">
-          <h3>LotIQ</h3>
-          <p>Cameras watch a commercial parking lot, spot the violation and send the tow request with the evidence attached. It’s live in Massachusetts.</p>
-          <p>I worked with their team on the video pipeline and the product around it: following one car from camera to camera, the towing workflow, and sign-up with Stripe billing. To save GPU time, each camera is checked once a second and only speeds up when something looks wrong.</p>
-          <a class="go" href="https://www.lotiq.pro/">Visit LotIQ</a>
-        </div>
-      </article>
+<div id="work">
 
-      <article class="w b" id="propel">
-        <a class="shot" href="https://www.propelcambridge.com/"><span>propelcambridge.com</span>
-          <img src="img/propel.webp" srcset="img/propel-800.webp 800w, img/propel.webp 1600w" sizes="(max-width:900px) 100vw, 42vw" width="1600" height="1000" loading="lazy" alt="Propel home page: a physics answer marked point by point against the mark scheme"></a>
-        <div class="txt">
-          <h3>Propel</h3>
-          <p>Marks O Level and A Level answers, typed or handwritten, against the real mark scheme, and shows where each mark was won or lost. Students can also ask it questions, and it answers from 80,000+ past-paper questions.</p>
-          <p>It’s our own product, and I worked on all of it: reading the handwriting, the marking, the feedback and the site around it.</p>
-          <a class="go" href="https://www.propelcambridge.com/">Visit Propel</a>
-        </div>
-      </article>
-
-      <article class="w b" id="rubric">
-        <a class="shot" href="https://rubric.pk/"><span>rubric.pk</span>
-          <img src="img/rubric.webp" srcset="img/rubric-800.webp 800w, img/rubric.webp 1600w" sizes="(max-width:900px) 100vw, 42vw" width="1600" height="1000" loading="lazy" alt="Rubric home page: a handwritten answer next to its score and feedback"></a>
-        <div class="txt">
-          <h3>Rubric</h3>
-          <p>Reads handwritten essays, grades them with a language model and explains the score, for people preparing for Pakistan’s civil service exams. More than 200 students joined in the first week.</p>
-          <p>Also ours, and I worked on this one end to end too, from OCR and grading to the back end and the site. Changes to production need my approval.</p>
-          <a class="go" href="https://rubric.pk/">Visit Rubric</a>
-        </div>
-      </article>
-
-      <article class="w a" id="awarecam">
-        <a class="shot" href="https://awarecam.com/"><span>awarecam.com</span>
-          <img src="img/awarecam.webp" srcset="img/awarecam-800.webp 800w, img/awarecam.webp 1600w" sizes="(max-width:900px) 100vw, 58vw" width="1600" height="1000" loading="lazy" alt="AwareCam page: a delivery detected on a front-door camera"></a>
-        <div class="txt">
-          <h3>AwareCam</h3>
-          <p>Turns the cameras a building already has into alerts for intrusion, crowds, smoke and vehicles.</p>
-          <p>I worked on detection and tracking. One GPU handles 10 to 12 live feeds, more than 100 frames a second in total, and takes under 100 ms to spot something.</p>
-          <a class="go" href="https://awarecam.com/">Visit AwareCam</a>
-        </div>
-      </article>
-
+<section class="thing" data-scene="sportworks">
+  <div class="pin">
+    <div class="stage"><div class="obj" data-dots="shirt"></div><img class="shot" data-dots="frame" src="img/sportworks.webp" srcset="img/sportworks-800.webp 800w, img/sportworks.webp 1600w" sizes="(min-width:900px) 52vw, 90vw" width="1600" height="1000" alt="The Sportworks website" loading="lazy"></div>
+    <div class="txt">
+      <h2>Sportworks</h2>
+      <p class="big">Clubs use it to sell sponsorship. It puts a brand on the kit, the LED boards and the stadium, turns that into images and video, and builds the pitch deck around it.</p>
+      <p>Its customers include Aston Villa, Reading FC and Williams Racing. I've been an engineer on it since July 2026, working across the AI image tools, video and decks.</p>
+      <form class="try" id="sponsor"><label for="brand">Put your name on the shirt</label><input id="brand" name="brand" maxlength="11" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="YOUR NAME" data-say="go on, sponsor it"></form>
+      <p class="go"><a class="btn" href="https://sportworks.io" target="_blank" rel="noopener" data-say="live site">Open sportworks.io</a></p>
     </div>
   </div>
 </section>
 
-<section class="pi" id="pideck">
-  <div class="wrap">
-    <div class="pi-t">
-      <h2>PiDeck: cameras that learn to chase off birds</h2>
-      <div>
-        <p>Small Raspberry Pi cameras spot birds and drive them away with water and a laser. The client needed to run them from anywhere, so I built the whole platform on my own.</p>
-        <p>One web page shows every device: its live screen, terminal, logs and settings, even behind a home router. The same page teaches the cameras to see better.</p>
-      </div>
-    </div>
-    <ol class="loop">
-      <li class="see"><svg viewBox="0 0 120 76" aria-hidden="true"><path class="wire" d="M0 63Q60 70 120 61"/><path class="bird" d="M44 39c3-9 11-14 19-13 4-7 13-9 18-3l9 4-9 3c-1 13-9 22-21 23l-3 11h-3l1-11c-6-1-10-4-12-8L25 52l-4-4z"/><rect class="det" x="16" y="12" width="80" height="56"/></svg><h3>Spot</h3><p>A camera sees a bird and saves the photo.</p></li>
-      <li><h3>Label</h3><p>The app draws the box. A person checks it in the browser.</p></li>
-      <li><h3>Train</h3><p>A GPU on AWS trains a new model, then switches itself off.</p></li>
-      <li><h3>Convert</h3><p>The model is shrunk to fit the small chip on each device.</p></li>
-      <li><h3>Prove</h3><p>It has to run on the real device. If it can’t, the old model comes back by itself.</p></li>
-    </ol>
-  </div>
-</section>
-
-<section class="also">
-  <div class="wrap two">
-    <div>
-      <h2>More from SovaVis</h2>
-      <ul class="list">
-        <li><h3>A door that knows your face</h3><p>For a client in Dubai. Face recognition runs offline on an NVIDIA Jetson the size of a hand, and opens a real lock.</p></li>
-        <li><h3>A fridge that bills you</h3><p>Two cameras see what you take and what you put back. Reading QR codes was slowing it down, so I rebuilt the pipeline in TensorRT to keep up in real time.</p></li>
-        <li><h3>Answers from 100,000 pages</h3><p>Document search with RAG that replies in under a second.</p></li>
-      </ul>
-    </div>
-    <div>
-      <h2>Projects and open source</h2>
-      <ul class="list">
-        <li><h3>Football highlights that cut themselves</h3><p>Finds the goals and near misses in a match video and joins them into one reel. It can also follow the ball across two or three cameras and switch to the best view.</p></li>
-        <li><h3>A camera you can talk to</h3><p>Ask in plain words what the cameras are seeing. An LLM agent checks the live detections, raises alerts and writes the summary.</p></li>
-        <li><h3>Two fixes for AI Connect</h3><p>An open-source chat SDK kept every failed PDF in memory. I took that from 50 MB to 0, then fixed a chat that never loaded after one failed request. Both are in review.</p><a class="go" href="https://github.com/tensorpass/aiconnect/pull/860">Memory fix</a><a class="go" href="https://github.com/tensorpass/aiconnect/pull/862">Loading fix</a></li>
-      </ul>
+<section class="thing flip" data-scene="lotiq">
+  <div class="pin">
+    <div class="stage"><div class="obj" data-dots="car"></div><img class="shot" data-dots="frame" src="img/lotiq.webp" srcset="img/lotiq-800.webp 800w, img/lotiq.webp 1600w" sizes="(min-width:900px) 52vw, 90vw" width="1600" height="1000" alt="The LotIQ website" loading="lazy"></div>
+    <div class="txt">
+      <h2>LotIQ</h2>
+      <p class="big">Cameras watch a commercial parking lot, spot the violation and send the tow request with the evidence attached. It's live in Massachusetts.</p>
+      <p>I worked with their team on the video pipeline and the product around it: following one car from camera to camera, the towing workflow, and sign-up with Stripe billing.</p>
+      <p>To save GPU time, each camera is checked once a second and only speeds up when something looks wrong.</p>
+      <p class="go"><a class="btn" href="https://www.lotiq.pro" target="_blank" rel="noopener" data-say="live site">Open lotiq.pro</a></p>
     </div>
   </div>
 </section>
 
-<section id="about">
-  <div class="wrap about">
-    <h2>I like the part after the model works</h2>
-    <div class="story">
-      <p>Getting a model to work once is the fun bit. Then someone has to make it fast enough, cheap enough and steady enough to leave running. That’s the job I keep choosing, and it’s how I ended up writing CUDA, wiring relays to a Jetson and cutting GPU time on AWS.</p>
-      <p>I’ve been building software since 2022, and I worked while I studied. In December 2025, with my computer science degree at FAST-NUCES still unfinished, I joined SovaVis as its first employee, beside the two founders. We’re now more than 20 people.</p>
-      <p>I graduated in 2026 with a place on the Dean’s Honour List, and I was the teaching assistant for our MLOps course.</p>
-      <p>I live in Islamabad, five hours ahead of UTC, and I’m happy to work European or US hours.</p>
+<section class="thing" data-scene="propel">
+  <div class="pin">
+    <div class="stage"><div class="obj" data-dots="sheet"></div><img class="shot" data-dots="frame" src="img/propel.webp" srcset="img/propel-800.webp 800w, img/propel.webp 1600w" sizes="(min-width:900px) 52vw, 90vw" width="1600" height="1000" alt="The Propel website" loading="lazy"></div>
+    <div class="txt">
+      <h2>Propel</h2>
+      <p class="big">Marks O Level and A Level answers, typed or handwritten, against the real mark scheme, and shows where each mark was won or lost.</p>
+      <p>Students can also ask it questions, and it answers from more than 80,000 past-paper questions. It's our own product, and I worked on all of it: reading the handwriting, the marking, the feedback and the site around it.</p>
+      <p class="go"><a class="btn" href="https://www.propelcambridge.com" target="_blank" rel="noopener" data-say="live site">Open propelcambridge.com</a></p>
     </div>
-    <dl class="facts">
-      <dt>LLMs</dt><dd>Agents, tool calling, MCP servers, RAG, OpenAI API, LangChain</dd>
-      <dt>Computer vision</dt><dd>PyTorch, YOLO, tracking across cameras, OCR, TensorRT, CUDA, Jetson</dd>
-      <dt>Back end and cloud</dt><dd>Python, FastAPI, PostgreSQL, AWS, Docker, GitHub Actions</dd>
-      <dt>Front end</dt><dd>TypeScript, React, Next.js</dd>
-    </dl>
   </div>
+</section>
+
+<section class="thing flip" data-scene="rubric">
+  <div class="pin">
+    <div class="stage"><div class="obj" data-dots="pencil"></div><img class="shot" data-dots="frame" src="img/rubric.webp" srcset="img/rubric-800.webp 800w, img/rubric.webp 1600w" sizes="(min-width:900px) 52vw, 90vw" width="1600" height="1000" alt="The Rubric website" loading="lazy"></div>
+    <div class="txt">
+      <h2>Rubric</h2>
+      <p class="big">Reads handwritten essays, grades them with a language model and explains the score, for people preparing for Pakistan's civil service exams.</p>
+      <p>More than 200 students joined in the first week. It's ours too, and I worked on it end to end, from OCR and grading to the back end and the site. Changes to production need my approval.</p>
+      <p class="go"><a class="btn" href="https://rubric.pk" target="_blank" rel="noopener" data-say="live site">Open rubric.pk</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="thing" data-scene="awarecam">
+  <div class="pin">
+    <div class="stage"><div class="obj" data-dots="camera"></div><img class="shot" data-dots="frame" src="img/awarecam.webp" srcset="img/awarecam-800.webp 800w, img/awarecam.webp 1600w" sizes="(min-width:900px) 52vw, 90vw" width="1600" height="1000" alt="The AwareCam website" loading="lazy"></div>
+    <div class="txt">
+      <h2>AwareCam</h2>
+      <p class="big">Turns the cameras a building already has into alerts for intrusion, crowds, smoke and vehicles.</p>
+      <p>I worked on detection and tracking. One GPU handles 10 to 12 live feeds, more than 100 frames a second in total, and takes under 100 ms to spot something.</p>
+      <p class="go"><a class="btn" href="https://awarecam.com" target="_blank" rel="noopener" data-say="live site">Open awarecam.com</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="pideck" data-scene="pideck">
+  <div class="stage wires" data-dots="birds"></div>
+  <div class="cols">
+    <h2>PiDeck</h2>
+    <div class="txt">
+      <p class="big">Small Raspberry Pi cameras spot birds and drive them away with water and a laser. The client needed to run them from anywhere, so I built the whole platform on my own.</p>
+      <p>One web page shows every device: its live screen, terminal, logs and settings, even behind a home router. The same page teaches the cameras to see better.</p>
+    </div>
+  </div>
+  <ol class="steps">
+    <li><h3>Spot</h3><p>A camera sees a bird and saves the photo.</p></li>
+    <li><h3>Label</h3><p>The app draws the box. A person checks it in the browser.</p></li>
+    <li><h3>Train</h3><p>A GPU on AWS trains a new model, then switches itself off.</p></li>
+    <li><h3>Convert</h3><p>The model is shrunk to fit the small chip on each device.</p></li>
+    <li><h3>Prove</h3><p>It has to run on the real device. If it can't, the old model comes back by itself.</p></li>
+  </ol>
+</section>
+
+<section class="more" data-scene="more">
+  <h2>More things that work</h2>
+  <div class="rows">
+    <ul>
+      <li data-shape="lock"><div class="mini" data-dots="lock"></div><h3>A door that knows your face</h3><p>For a client in Dubai. It runs offline on an NVIDIA Jetson and opens a real lock.</p></li>
+      <li data-shape="fridge"><div class="mini" data-dots="fridge"></div><h3>A fridge that bills you</h3><p>Two cameras see what you take and what you put back. Reading QR codes slowed it down, so I rebuilt the pipeline in TensorRT to keep up in real time.</p></li>
+      <li data-shape="pages"><div class="mini" data-dots="pages"></div><h3>Answers from 100,000 pages</h3><p>Document search that replies in under a second.</p></li>
+      <li data-shape="ball"><div class="mini" data-dots="ball"></div><h3>Football highlights that cut themselves</h3><p>It finds the goals and near misses in a match and joins them into one reel. It can also follow the ball across two or three cameras.</p></li>
+      <li data-shape="chat"><div class="mini" data-dots="chat"></div><h3>A camera you can talk to</h3><p>An AI agent checks live detections, raises alerts and writes the summary.</p></li>
+      <li data-shape="merge"><div class="mini" data-dots="merge"></div><h3>Two fixes for AI Connect</h3><p>This open-source chat kit kept every failed PDF in memory. I took that from 50 MB to 0, then fixed a chat that never loaded after one failed request. Both are in review: <a href="https://github.com/tensorpass/aiconnect/pull/860" target="_blank" rel="noopener" data-say="on GitHub">memory fix</a>, <a href="https://github.com/tensorpass/aiconnect/pull/862" target="_blank" rel="noopener" data-say="on GitHub">loading fix</a>.</p></li>
+    </ul>
+    <div class="side"><div class="stage" id="moreStage"></div></div>
+  </div>
+</section>
+</div>
+
+<section class="about" id="about" data-scene="about">
+  <div class="stage land" data-dots="hills"></div>
+  <div class="who">
+    <img src="img/azfar-800.webp" srcset="img/azfar-800.webp 800w, img/azfar.webp 1500w" sizes="(min-width:900px) 34vw, 90vw" width="1500" height="1486" alt="Azfar Bilal" loading="lazy" data-say="the real one">
+    <div class="txt">
+      <h2>That's me without the dots</h2>
+      <p class="big">Getting a model to work once is the fun bit. Then someone has to make it fast enough, cheap enough and steady enough to leave running. That's the job I keep choosing.</p>
+      <p>I've been building software since 2022 and worked while I studied. In December 2025 I joined SovaVis as the first employee, beside the two founders. We're now more than 20 people.</p>
+      <p>I graduated from FAST-NUCES in 2026 with a computer science degree, made the Dean's Honour List and was a teaching assistant for MLOps. I live in Islamabad, five hours ahead of UTC, and I'm happy to work European or US hours.</p>
+      <dl>
+        <div><dt>Language models</dt><dd>Agents, tool calling, MCP servers, RAG, OpenAI API, LangChain</dd></div>
+        <div><dt>Vision</dt><dd>PyTorch, YOLO, tracking across cameras, OCR, TensorRT, CUDA, Jetson</dd></div>
+        <div><dt>Back end</dt><dd>Python, FastAPI, PostgreSQL, AWS, Docker, GitHub Actions</dd></div>
+        <div><dt>Front end</dt><dd>TypeScript, React, Next.js</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact" data-scene="contact">
+  <div class="stage say" data-dots="word"></div>
+  <form class="try" id="talk"><label for="word">Type something and the dots will say it</label><input id="word" name="word" maxlength="10" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="hello" data-say="type here"></form>
+  <h2 class="sr">Contact</h2>
+  <a class="mail" href="mailto:azfarbilal2004@gmail.com" data-say="writes me an email">azfarbilal2004<wbr>@gmail.com</a>
+  <ul class="links">
+    <li><a href="tel:+923320947112">+92 332 0947112</a></li>
+    <li><a href="https://www.linkedin.com/in/b-azfar" target="_blank" rel="noopener">LinkedIn</a></li>
+    <li><a href="https://github.com/Azfar-950" target="_blank" rel="noopener">GitHub</a></li>
+    <li><a href="Azfar_Bilal_Resume.pdf" data-say="opens a PDF">Résumé</a></li>
+  </ul>
+  <p class="fine">Product names and pictures belong to their owners and come from their public sites, December 2026. Most of this code is in private repositories, but I'm glad to talk through how it works.</p>
 </section>
 </main>
-
-<footer class="end" id="contact">
-  <section class="wrap">
-    <h2>Hiring? Write to me.</h2>
-    <a class="mail" href="mailto:azfarbilal2004@gmail.com">azfarbilal2004@gmail.com</a>
-    <ul class="links">
-      <li><a href="https://www.linkedin.com/in/b-azfar">LinkedIn</a></li>
-      <li><a href="https://github.com/Azfar-950">GitHub</a></li>
-      <li><a href="tel:+923320947112">+92 332 0947112</a></li>
-      <li><a href="Azfar_Bilal_Resume.pdf">Résumé (PDF)</a></li>
-    </ul>
-    <p class="fine">Product names and pictures belong to their owners and come from their public sites, December 2026. Most of this code is in private repositories, but I’m glad to talk through how it works.</p>
-  </section>
-</footer>
+<video id="eye" muted playsinline hidden></video>
 </body>
 </html>
